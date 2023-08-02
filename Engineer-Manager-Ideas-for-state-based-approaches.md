@@ -23,8 +23,7 @@
 * RestoreEnergy
 * MassDrainCheck
 
-**AddUnit**  
-Units that need to be added to the engineermanager.  
+**Adding Units to Engineer Manager**  
 Used for setting EngineerManager data on engineer, sets callbacks on engineers for the following events  
 
 Callback on destroyed (unit class)  
