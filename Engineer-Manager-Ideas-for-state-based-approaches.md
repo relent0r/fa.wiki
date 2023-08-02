@@ -25,4 +25,12 @@
 
 **AddUnit**  
 Units that need to be added to the engineermanager.  
-Used for setting EngineerManager data on engineer 
+Used for setting EngineerManager data on engineer, sets callbacks on engineers for the following events  
+Callback on destroyed (unit class)  
+* OnReclaimed
+* OnCaptured
+* OnKilled
+callback on captured (unit class)  
+* OnCaptured
+* OnCapturedNewUnit
+
