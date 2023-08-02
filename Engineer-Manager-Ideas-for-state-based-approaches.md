@@ -7,21 +7,21 @@ Creation
 * ConsumptionUnits ()
 
 Unused functionality?
-EnableGroup
-ProductionCheck
-ExperimentalCheck
-AssistCheck
-LowMass
-LowMassRepeatThread
-RestoreMass
-MassCheck
-DisableMassGroup
-EnergyCheck
-DisableEnergyGroup
-LowEnergy
-LowEnergyRepeatThread
-RestoreEnergy
-MassDrainCheck
+* EnableGroup
+* ProductionCheck
+* ExperimentalCheck
+* AssistCheck
+* LowMass
+* LowMassRepeatThread
+* RestoreMass
+* MassCheck
+* DisableMassGroup
+* EnergyCheck
+* DisableEnergyGroup
+* LowEnergy
+* LowEnergyRepeatThread
+* RestoreEnergy
+* MassDrainCheck
 
 AddUnit
 Units that need to be added to the engineermanager.
