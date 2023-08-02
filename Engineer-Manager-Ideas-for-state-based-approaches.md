@@ -29,8 +29,8 @@ Used for setting EngineerManager data on engineer, sets callbacks on engineers f
 Callback on destroyed (unit class)  
 * OnReclaimed
 * OnCaptured
-* OnKilled
-callback on captured (unit class)  
+* OnKilled  
+callback on captured (unit class)    
 * OnCaptured
 * OnCapturedNewUnit
 
