@@ -1,12 +1,12 @@
-Default Engineer Manager components
+# Default Engineer Manager components
 
-Creation
+**Creation**
 * Location (position)
 * Radius
 * LocationType (base name)
 * ConsumptionUnits ()
 
-Unused functionality?
+**Unused functionality?**
 * EnableGroup
 * ProductionCheck
 * ExperimentalCheck
@@ -23,6 +23,6 @@ Unused functionality?
 * RestoreEnergy
 * MassDrainCheck
 
-AddUnit
-Units that need to be added to the engineermanager.
+**AddUnit**
+Units that need to be added to the engineermanager.  
 Used for setting EngineerManager data on engineer 
