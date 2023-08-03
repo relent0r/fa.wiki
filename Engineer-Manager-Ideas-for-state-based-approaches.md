@@ -54,3 +54,14 @@ Used to assigning task, and waiting on task loops. Creates a reliable method of 
 The engineer task acquisition does not take engineer position into account. There is nothing to stop an engineer half a map away picking up a task despite the travel time required being higher than the time to task completion for a local engineer.
 Solution : Take travel time to engineer manager into account. Allow the manager to create a request flag when an engineer wanted to pick up a job but was not within range (indicating something could be done if an engineer was available at that location) so that engineer unit builders could be triggered for factories.
 
+### Strategic focus  
+There are some general focus areas that a player will perform.  
+* Defense  
+* Offense  
+* Expansion  
+* Technology  
+* Economy  
+  
+As players we modify our play styles depending on which focus area we believe we should be taking. The AI depends on builder conditions for these types of manipulations. This is tricky to implement as it is either on or off with no variation.  
+Priority functions are another method of manipulating this focus, as it can change the direction of an AI assuming the builders are designed with this in mind.  
+The structure manager also needs to be take into account here as it will be controlling various aspects of economy and technology.  
